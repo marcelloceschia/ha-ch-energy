@@ -1,0 +1,1876 @@
+{
+  "dsoName": "Technische Werke Eschlikon",
+  "dsoNumber": 10011012345,
+  "tariffs": [
+    {
+      "tariffName": "Basis – Energie Grün",
+      "customerType": "Basis",
+      "customerVoltageLevel": 7,
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1655,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "Basis – Energie Blau – Standard",
+      "customerType": "Basis",
+      "customerVoltageLevel": 7,
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1505,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "Basis – Energie Grau",
+      "customerType": "Basis",
+      "customerVoltageLevel": 7,
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1405,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "KMU – Energie Grün",
+      "customerType": "KMU",
+      "customerVoltageLevel": 7,
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1645,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "KMU – Energie Blau – Standard",
+      "customerType": "KMU",
+      "customerVoltageLevel": 7,
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1495,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "KMU – Energie Grau",
+      "customerType": "KMU",
+      "customerVoltageLevel": 7,
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1395,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "Industrie NS – Energie Grün",
+      "customerType": "Industrie NS",
+      "customerVoltageLevel": 7,
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1645,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "Industrie NS – Energie Blau – Standard",
+      "customerType": "Industrie NS",
+      "customerVoltageLevel": 7,
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1495,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "Industrie NS – Energie Grau",
+      "customerType": "Industrie NS",
+      "customerVoltageLevel": 7,
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1395,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "Industrie MS1 – Energie Grün",
+      "customerType": "Industrie MS1",
+      "customerVoltageLevel": 5,
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1645,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "Industrie MS1 – Energie Blau – Standard",
+      "customerType": "Industrie MS1",
+      "customerVoltageLevel": 5,
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1495,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "Industrie MS1 – Energie Grau",
+      "customerType": "Industrie MS1",
+      "customerVoltageLevel": 5,
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1395,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "Industrie MS2 – Energie Grün",
+      "customerType": "Industrie MS2",
+      "customerVoltageLevel": 5,
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1645,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "Industrie MS2 – Energie Blau – Standard",
+      "customerType": "Industrie MS2",
+      "customerVoltageLevel": 5,
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1495,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "Industrie MS2 – Energie Grau",
+      "customerType": "Industrie MS2",
+      "customerVoltageLevel": 5,
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1395,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "LEG Basis – Energie Grün",
+      "customerType": "LEG Basis",
+      "customerVoltageLevel": 7,
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1655,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "LEG Basis – Energie Blau – Standard",
+      "customerType": "LEG Basis",
+      "customerVoltageLevel": 7,
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1505,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "LEG Basis – Energie Grau",
+      "customerType": "LEG Basis",
+      "customerVoltageLevel": 7,
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1405,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "LEG KMU – Energie Grün",
+      "customerType": "LEG KMU",
+      "customerVoltageLevel": 7,
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1645,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "LEG KMU – Energie Blau – Standard",
+      "customerType": "LEG KMU",
+      "customerVoltageLevel": 7,
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1495,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "LEG KMU – Energie Grau",
+      "customerType": "LEG KMU",
+      "customerVoltageLevel": 7,
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1395,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "LEG Industrie NS – Energie Grün",
+      "customerType": "LEG Industrie NS",
+      "customerVoltageLevel": 7,
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1645,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "LEG Industrie NS – Energie Blau – Standard",
+      "customerType": "LEG Industrie NS",
+      "customerVoltageLevel": 7,
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1495,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "LEG Industrie NS – Energie Grau",
+      "customerType": "LEG Industrie NS",
+      "customerVoltageLevel": 7,
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1395,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "LEG Industrie MS1 – Energie Grün",
+      "customerType": "LEG Industrie MS1",
+      "customerVoltageLevel": 5,
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1645,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "LEG Industrie MS1 – Energie Blau – Standard",
+      "customerType": "LEG Industrie MS1",
+      "customerVoltageLevel": 5,
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1495,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "LEG Industrie MS1 – Energie Grau",
+      "customerType": "LEG Industrie MS1",
+      "customerVoltageLevel": 5,
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1395,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "LEG Industrie MS2 – Energie Grün",
+      "customerType": "LEG Industrie MS2",
+      "customerVoltageLevel": 5,
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1645,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "LEG Industrie MS2 – Energie Blau – Standard",
+      "customerType": "LEG Industrie MS2",
+      "customerVoltageLevel": 5,
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1495,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "LEG Industrie MS2 – Energie Grau",
+      "customerType": "LEG Industrie MS2",
+      "customerVoltageLevel": 5,
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1395,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "Temporär – Energie",
+      "customerType": "Temporär",
+      "customerVoltageLevel": 7,
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.19,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "Basis – Netznutzung",
+      "customerType": "Basis",
+      "customerVoltageLevel": 7,
+      "tariffType": "grid",
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 12.3,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "20:00",
+            "price": 0.1123,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "20:00",
+            "to": "00:00",
+            "price": 0.0893,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.0893,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0893,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "KMU – Netznutzung",
+      "customerType": "KMU",
+      "customerVoltageLevel": 7,
+      "tariffType": "grid",
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 12.3,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "20:00",
+            "price": 0.0883,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "20:00",
+            "to": "00:00",
+            "price": 0.0773,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.0773,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0773,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 10.3,
+            "priceUnit": "CHF/kW/M"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "Industrie NS – Netznutzung",
+      "customerType": "Industrie NS",
+      "customerVoltageLevel": 7,
+      "tariffType": "grid",
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 12.3,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "20:00",
+            "price": 0.0843,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "20:00",
+            "to": "00:00",
+            "price": 0.0733,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.0733,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0733,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 10.8,
+            "priceUnit": "CHF/kW/M"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "Industrie MS1 – Netznutzung",
+      "customerType": "Industrie MS1",
+      "customerVoltageLevel": 5,
+      "tariffType": "grid",
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 12.3,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "20:00",
+            "price": 0.0553,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "20:00",
+            "to": "00:00",
+            "price": 0.0503,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.0503,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0503,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 10.8,
+            "priceUnit": "CHF/kW/M"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "Industrie MS2 – Netznutzung",
+      "customerType": "Industrie MS2",
+      "customerVoltageLevel": 5,
+      "tariffType": "grid",
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 12.3,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "20:00",
+            "price": 0.0503,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "20:00",
+            "to": "00:00",
+            "price": 0.0463,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.0463,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0463,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 10.8,
+            "priceUnit": "CHF/kW/M"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "Temporär – Netznutzung",
+      "customerType": "Temporär",
+      "customerVoltageLevel": 7,
+      "tariffType": "grid",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 12.3,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.2853,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "LEG Basis 1 – Netznutzung",
+      "customerType": "LEG Basis",
+      "customerVoltageLevel": 7,
+      "tariffType": "grid",
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 7.38,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "20:00",
+            "price": 0.0795,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "20:00",
+            "to": "00:00",
+            "price": 0.0657,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.0657,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0657,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "LEG Basis 2 – Netznutzung",
+      "customerType": "LEG Basis",
+      "customerVoltageLevel": 7,
+      "tariffType": "grid",
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 9.84,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "20:00",
+            "price": 0.0959,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "20:00",
+            "to": "00:00",
+            "price": 0.0775,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.0775,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0775,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "LEG KMU 1 – Netznutzung",
+      "customerType": "LEG KMU",
+      "customerVoltageLevel": 7,
+      "tariffType": "grid",
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 7.38,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "20:00",
+            "price": 0.0651,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "20:00",
+            "to": "00:00",
+            "price": 0.0585,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.0585,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0585,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 6.18,
+            "priceUnit": "CHF/kW/M"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "LEG KMU 2 – Netznutzung",
+      "customerType": "LEG KMU",
+      "customerVoltageLevel": 7,
+      "tariffType": "grid",
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 9.84,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "20:00",
+            "price": 0.0767,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "20:00",
+            "to": "00:00",
+            "price": 0.0679,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.0679,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0679,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 8.24,
+            "priceUnit": "CHF/kW/M"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "LEG Industrie NS1 – Netznutzung",
+      "customerType": "LEG Industrie NS",
+      "customerVoltageLevel": 7,
+      "tariffType": "grid",
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 7.38,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "20:00",
+            "price": 0.0627,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "20:00",
+            "to": "00:00",
+            "price": 0.0561,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.0561,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0561,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 6.48,
+            "priceUnit": "CHF/kW/M"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "LEG Industrie NS2 – Netznutzung",
+      "customerType": "LEG Industrie NS",
+      "customerVoltageLevel": 7,
+      "tariffType": "grid",
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 9.84,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "20:00",
+            "price": 0.0735,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "20:00",
+            "to": "00:00",
+            "price": 0.0647,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.0647,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0647,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 8.64,
+            "priceUnit": "CHF/kW/M"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "LEG Industrie MS1 – Netznutzung",
+      "customerType": "LEG Industrie MS1",
+      "customerVoltageLevel": 5,
+      "tariffType": "grid",
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 7.38,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "20:00",
+            "price": 0.0453,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "20:00",
+            "to": "00:00",
+            "price": 0.0423,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.0423,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0423,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 6.48,
+            "priceUnit": "CHF/kW/M"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "LEG Industrie MS2 – Netznutzung",
+      "customerType": "LEG Industrie MS2",
+      "customerVoltageLevel": 5,
+      "tariffType": "grid",
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 7.38,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "20:00",
+            "price": 0.0423,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "20:00",
+            "to": "00:00",
+            "price": 0.0399,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.0399,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0399,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 6.48,
+            "priceUnit": "CHF/kW/M"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "Messung – Virtueller Zähler",
+      "customerType": "Messung",
+      "customerVoltageLevel": 7,
+      "tariffType": "metering",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 2.0,
+          "priceUnit": "CHF/M"
+        }
+      }
+    },
+    {
+      "tariffName": "Messung – Direktmessung NS",
+      "customerType": "Messung",
+      "customerVoltageLevel": 7,
+      "tariffType": "metering",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 5.25,
+          "priceUnit": "CHF/M"
+        }
+      }
+    },
+    {
+      "tariffName": "Messung – Wandler NS",
+      "customerType": "Messung",
+      "customerVoltageLevel": 7,
+      "tariffType": "metering",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 15.0,
+          "priceUnit": "CHF/M"
+        }
+      }
+    },
+    {
+      "tariffName": "Messung – Mittelspannung",
+      "customerType": "Messung",
+      "customerVoltageLevel": 5,
+      "tariffType": "metering",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prices": {
+        "base": {
+          "price": 55.0,
+          "priceUnit": "CHF/M"
+        }
+      }
+    }
+  ]
+}
