@@ -161,5 +161,10 @@ Ziel-Feeds auf GitHub Pages:
 
 `PREDEFINED_DSOS["EWL Genossenschaft"]` verweist für 2026/2027 auf diese
 jahresspezifischen URLs. Hosting, Katalog-Merge und Release bleiben getrennte
-Schritte. Die Live-Nachprüfung nach dem Pages-Deployment wird im Pull Request
-mit HTTP-Status und Hash dokumentiert.
+Schritte.
+
+**Live-Nachprüfung 15.12.2026:** Beide URLs liefern mit dem
+Integrations-User-Agent HTTP 200, `application/json`, sieben Tarife und exakt
+die oben genannten SHA-256-Hashes. Beide Live-Dokumente bestehen zusätzlich die
+offizielle OpenAPI-1.0.1-Prüfung inklusive Datumsformaten sowie den
+Projektvalidator ohne Fehler. Pages-Deployment: `gh-pages` Commit `9a5f1e0`.
