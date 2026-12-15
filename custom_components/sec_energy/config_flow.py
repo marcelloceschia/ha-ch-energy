@@ -146,7 +146,8 @@ PREDEFINED_DSOS = {
     "EW Sirnach AG": {2026: "https://ewsirnach.ch/userdata/download/Strompreise/2026/preise-2026-ewsirnach-maschinenlesbar.json", 2027: "https://ewsirnach.ch/userdata/download/Strompreise/2027/preise-2027-ewsirnach-maschinenlesbar.json"},
     "EW Uznach": {2026: "https://ewu.ch/wp-content/uploads/2025/08/Tarife_EW_Uznach_2026-1.json"},
     "EWK Energie AG": {2026: "https://ewk-energie.ch/wp-content/uploads/2025/08/Tarife_EWK-Energie-AG_2026.json"},
-    "EWL Genossenschaft": {2026: "https://www.ewl.ch/media/filer/2025/20250828_tariffs.json", 2027: "https://www.ewl.ch/media/filer/2026/20260831_tariffs.json"},
+    # Both years: reviewed PDF reconstructions hosted on GitHub Pages.
+    "EWL Genossenschaft": {2026: "https://marcelloceschia.github.io/ha-ch-energy/tariffs/ewl/2026_tariffs.json", 2027: "https://marcelloceschia.github.io/ha-ch-energy/tariffs/ewl/2027_tariffs.json"},
     "Elektra Aristau (VNB)": {2026: "https://www.elektra-aristau.ch/media/tarifs_json/Tarife_ElektraAristau_2026.json"},
     "Elektra Beinwil": {2026: "https://www.elektra-beinwil.ch/sites/default/files/Tarife_Elektra_Beinwil_2026.json"},
     "Elektra Büttikon": {2026: "https://www.buettikon.ch/sites/default/files/2025-08/Tarife_Elektra-Bu%CC%88ttikon_2026.json"},
