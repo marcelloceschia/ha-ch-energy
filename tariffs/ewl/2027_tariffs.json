@@ -1,0 +1,241 @@
+{
+  "dsoName": "EWL Genossenschaft",
+  "dsoNumber": 10162012345,
+  "tariffs": [
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Basis NS",
+      "tariffType": "grid",
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "PDF-Rekonstruktion 2027, kein offizieller JSON-Feed. Quelle: https://www.strompreis.elcom.admin.ch/api/download-operator-document/9ce5569f89cfef92e3a3c0fa6a9c2b43_d8bf7d841a98fb4854d70419e8564c920e4fb5da89dd9804bd39def339bc773433d24978; Struktur und DSO-Identität aus https://web.archive.org/web/20251016130104id_/https://www.ewl.ch/media/filer/2025/20250828_tariffs.json. Alle Preise exkl. MWST.",
+      "customerType": "Privat- und Gewerbekunden bis 50'000 kWh Jahresverbrauch.",
+      "prices": {
+        "base": {
+          "price": 2.5,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.085,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0,
+            "priceUnit": "CHF/kW/M"
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.059,
+            "priceUnit": "CHF/kVarh"
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      }
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Leistung NS",
+      "tariffType": "grid",
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "PDF-Rekonstruktion 2027, kein offizieller JSON-Feed. Quelle: https://www.strompreis.elcom.admin.ch/api/download-operator-document/9ce5569f89cfef92e3a3c0fa6a9c2b43_d8bf7d841a98fb4854d70419e8564c920e4fb5da89dd9804bd39def339bc773433d24978; Struktur und DSO-Identität aus https://web.archive.org/web/20251016130104id_/https://www.ewl.ch/media/filer/2025/20250828_tariffs.json. Alle Preise exkl. MWST. Arbeitspreis nach Gewerbeblatt Seite 2 und https://www.ewl.ch/liefern/tarife/: 7.40 Rp./kWh, bestätigt durch die Totals 21.15/18.15; die Netznutzungs-Übersicht Seite 3 nennt abweichend 8.50.",
+      "customerType": "Gewerbekunden mit mehr als 50'000 kWh Jahresverbrauch.",
+      "prices": {
+        "base": {
+          "price": 25,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.074,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 9.5,
+            "priceUnit": "CHF/kW/M"
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.059,
+            "priceUnit": "CHF/kVarh"
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      }
+    },
+    {
+      "customerVoltageLevel": 5,
+      "tariffName": "Leistung MS",
+      "tariffType": "grid",
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "PDF-Rekonstruktion 2027, kein offizieller JSON-Feed. Quelle: https://www.strompreis.elcom.admin.ch/api/download-operator-document/9ce5569f89cfef92e3a3c0fa6a9c2b43_d8bf7d841a98fb4854d70419e8564c920e4fb5da89dd9804bd39def339bc773433d24978; Struktur und DSO-Identität aus https://web.archive.org/web/20251016130104id_/https://www.ewl.ch/media/filer/2025/20250828_tariffs.json. Alle Preise exkl. MWST.",
+      "customerType": "Grosskunden mit Anschluss an die Mittelspannung.",
+      "prices": {
+        "base": {
+          "price": 25,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.06,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 8.5,
+            "priceUnit": "CHF/kW/M"
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.059,
+            "priceUnit": "CHF/kVarh"
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      }
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Gemeindeabgaben",
+      "tariffType": "regional_fees",
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "PDF-Rekonstruktion 2027, kein offizieller JSON-Feed. Quelle: https://www.strompreis.elcom.admin.ch/api/download-operator-document/9ce5569f89cfef92e3a3c0fa6a9c2b43_d8bf7d841a98fb4854d70419e8564c920e4fb5da89dd9804bd39def339bc773433d24978; Struktur und DSO-Identität aus https://web.archive.org/web/20251016130104id_/https://www.ewl.ch/media/filer/2025/20250828_tariffs.json. Alle Preise exkl. MWST.",
+      "customerType": "Alle",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 584,
+            "municipalityName": "Lauterbrunnen",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.004,
+                "priceUnit": "CHF/kWh"
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      }
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Energie Grundversorgung",
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-03-31",
+      "comment": "PDF-Rekonstruktion 2027, kein offizieller JSON-Feed. Quelle: https://www.strompreis.elcom.admin.ch/api/download-operator-document/9ce5569f89cfef92e3a3c0fa6a9c2b43_d8bf7d841a98fb4854d70419e8564c920e4fb5da89dd9804bd39def339bc773433d24978; Struktur und DSO-Identität aus https://web.archive.org/web/20251016130104id_/https://www.ewl.ch/media/filer/2025/20250828_tariffs.json. Alle Preise exkl. MWST.",
+      "customerType": "Alle",
+      "prices": {
+        "base": {
+          "price": 2.5,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.105,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Energie Grundversorgung (1)",
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2027-04-01",
+      "endDate": "2027-09-30",
+      "comment": "PDF-Rekonstruktion 2027, kein offizieller JSON-Feed. Quelle: https://www.strompreis.elcom.admin.ch/api/download-operator-document/9ce5569f89cfef92e3a3c0fa6a9c2b43_d8bf7d841a98fb4854d70419e8564c920e4fb5da89dd9804bd39def339bc773433d24978; Struktur und DSO-Identität aus https://web.archive.org/web/20251016130104id_/https://www.ewl.ch/media/filer/2025/20250828_tariffs.json. Alle Preise exkl. MWST.",
+      "customerType": "Alle",
+      "prices": {
+        "base": {
+          "price": 2.5,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.075,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Energie Grundversorgung (2)",
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2027-10-01",
+      "endDate": "2027-12-31",
+      "comment": "PDF-Rekonstruktion 2027, kein offizieller JSON-Feed. Quelle: https://www.strompreis.elcom.admin.ch/api/download-operator-document/9ce5569f89cfef92e3a3c0fa6a9c2b43_d8bf7d841a98fb4854d70419e8564c920e4fb5da89dd9804bd39def339bc773433d24978; Struktur und DSO-Identität aus https://web.archive.org/web/20251016130104id_/https://www.ewl.ch/media/filer/2025/20250828_tariffs.json. Alle Preise exkl. MWST.",
+      "customerType": "Alle",
+      "prices": {
+        "base": {
+          "price": 2.5,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.105,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    }
+  ]
+}
