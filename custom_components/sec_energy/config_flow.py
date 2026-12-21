@@ -147,7 +147,7 @@ PREDEFINED_DSOS = {
     "EW Uznach": {2026: "https://ewu.ch/wp-content/uploads/2025/08/Tarife_EW_Uznach_2026-1.json"},
     "EWK Energie AG": {2026: "https://ewk-energie.ch/wp-content/uploads/2025/08/Tarife_EWK-Energie-AG_2026.json"},
     "EWL Genossenschaft": {2026: "https://www.ewl.ch/media/filer/2025/20250828_tariffs.json", 2027: "https://www.ewl.ch/media/filer/2026/20260831_tariffs.json"},
-    "Elektra Aristau (VNB)": {2026: "https://www.elektra-aristau.ch/media/tarifs_json/Tarife_ElektraAristau_2026.json"},
+    "Elektra Aristau (VNB)": "https://www.strompreisvergleich.ch/tarife/data/10678012345/tarife.json",
     "Elektra Beinwil": {2026: "https://www.elektra-beinwil.ch/sites/default/files/Tarife_Elektra_Beinwil_2026.json"},
     "Elektra Büttikon": {2026: "https://www.buettikon.ch/sites/default/files/2025-08/Tarife_Elektra-Bu%CC%88ttikon_2026.json"},
     "Elektra Genossenschaft Arni-Islisberg": {2026: "https://egai.ch/index_htm_files/Tarife_Elektra_Arni-Islisberg_2026.json"},
@@ -215,7 +215,7 @@ PREDEFINED_DSOS = {
     "Technische Betriebe Birmenstorf": {2026: "https://energieverbrauch.ch/download/Tarife/Technische_Betriebe_Birmenstorf_2026.json"},
     "Technische Betriebe Flawil (TBF)": {2026: 'https://www.tbflawil.ch/tarifkommunikation/2026_tariffs.json', 2027: 'https://www.tbflawil.ch/tarifkommunikation/2027_tariffs.json'},
     "Technische Betriebe Glarus Nord (TBGN)": {2026: "https://www.tbgn.ch/images/T2026/TBGN-Strom-Tarife-2026.json"},
-    "Technische Betriebe Oberentfelden": {2026: "https://www.oberentfelden.ch/sites/default/files/2025-08/Tarife_Technische_Betriebe_Oberentfelden_2026.json"},
+    "Technische Betriebe Oberentfelden": "https://strompreisvergleich.ch/tarife/data/10247012345/tarife.json",
     "Technische Betriebe Weinfelden AG": {2026: "https://tbweinfelden.ch/stromtarife/stromtarife-2026.json", 2027: "https://www.tbweinfelden.ch/stromtarife/stromtarife-2027.json"},
     "Technische Gemeindebetriebe Wängi": {2026: "https://tbwaengi.ch/userdata/files/preise_2026_tbwaengi_maschinenlesbar.json", 2027: "https://www.tbwaengi.ch/userdata/dateien/json_dateien/preise-2027-tbwaengi-maschinenlesbar.json"},
     # 2026: reviewed PDF reconstruction; 2027: official operator JSON.

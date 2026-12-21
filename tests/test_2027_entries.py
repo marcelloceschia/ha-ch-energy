@@ -62,8 +62,10 @@ class Test2027Entries(unittest.TestCase):
     def test_no_unapproved_third_party_urls(self):
         """Only approved exact third-party URLs remain in the catalog."""
         approved = {
+            "Elektra Aristau (VNB)": "https://www.strompreisvergleich.ch/tarife/data/10678012345/tarife.json",
             "Elektra Sins": "https://strompreisvergleich.ch/tarife/data/10346012345/tarife.json",
             "Energie Gossau AG": "https://strompreisvergleich.ch/tarife/data/10766012345/tarife.json",
+            "Technische Betriebe Oberentfelden": "https://strompreisvergleich.ch/tarife/data/10247012345/tarife.json",
         }
         for key, source in CATALOG.items():
             urls = source.values() if isinstance(source, dict) else [source]
