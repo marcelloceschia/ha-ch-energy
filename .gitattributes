@@ -1,2 +1,5 @@
 # Preserve the published Sins fixture byte-for-byte, including CRLF.
 tests/fixtures/sins_2026_2027.json -text whitespace=cr-at-eol
+# Preserve the verified encontrol snapshots, including CRLF/trailing spaces.
+tests/fixtures/elektra_aristau_2026_2027.json -text whitespace=-trailing-space,cr-at-eol
+tests/fixtures/oberentfelden_2026_2027.json -text whitespace=-trailing-space,cr-at-eol
